@@ -248,6 +248,3 @@ District,Eastbound,NOTTING HILL GATE,BAYSWATER,1.77
 District,Eastbound,BAYSWATER,PADDINGTON (Dis),1.63
 District,Eastbound,PADDINGTON (Dis),EDGWARE ROAD,2.15
 North Overground,Southbound,RICHMOND,WEST HAMPSTEAD,26
-North Overground,Southbound,WEST HAMPSTEAD,HIGHBURY,18
-North Overground,Northbound,HIGHBURY,WEST HAMPSTEAD,18
-North Overground,Northbound,WEST HAMPSTEAD,RICHMOND,26
